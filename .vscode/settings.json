@@ -1,0 +1,5 @@
+{
+    "java.compile.nullAnalysis.mode": "automatic",
+    "dotenv.enableDotenv": true,
+    "dotenv.path": "./.env"
+}
